@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" fill="none">
+  <rect width="640" height="300" fill="#0F1B26"/>
+  <g opacity="0.35">
+    <circle cx="52" cy="60" r="1.6" fill="#4FA3D1"/>
+    <circle cx="86" cy="96" r="1.6" fill="#4FA3D1"/>
+    <circle cx="120" cy="60" r="1.6" fill="#4FA3D1"/>
+    <circle cx="154" cy="108" r="1.6" fill="#4FA3D1"/>
+    <circle cx="188" cy="72" r="1.6" fill="#4FA3D1"/>
+    <circle cx="60" cy="140" r="1.6" fill="#4FA3D1"/>
+    <circle cx="146" cy="170" r="1.6" fill="#4FA3D1"/>
+    <circle cx="96" cy="208" r="1.6" fill="#4FA3D1"/>
+    <circle cx="188" cy="196" r="1.6" fill="#4FA3D1"/>
+    <circle cx="228" cy="120" r="1.6" fill="#4FA3D1"/>
+  </g>
+
+  <g>
+    <rect x="44" y="44" width="132" height="40" rx="8" fill="#17293A" stroke="#2A5885" stroke-width="1.6"/>
+    <rect x="62" y="60" width="76" height="5" rx="2.5" fill="#4A7DA8"/>
+    <rect x="62" y="70" width="44" height="5" rx="2.5" fill="#33597D"/>
+
+    <rect x="44" y="104" width="132" height="40" rx="8" fill="#17293A" stroke="#2A5885" stroke-width="1.6"/>
+    <rect x="62" y="120" width="66" height="5" rx="2.5" fill="#4A7DA8"/>
+    <rect x="62" y="130" width="82" height="5" rx="2.5" fill="#33597D"/>
+
+    <rect x="44" y="164" width="132" height="40" rx="8" fill="#17293A" stroke="#2A5885" stroke-width="1.6"/>
+    <rect x="62" y="180" width="72" height="5" rx="2.5" fill="#4A7DA8"/>
+    <rect x="62" y="190" width="50" height="5" rx="2.5" fill="#33597D"/>
+
+    <rect x="44" y="224" width="132" height="40" rx="8" fill="#17293A" stroke="#2A5885" stroke-width="1.6"/>
+    <rect x="62" y="240" width="58" height="5" rx="2.5" fill="#4A7DA8"/>
+    <rect x="62" y="250" width="74" height="5" rx="2.5" fill="#33597D"/>
+  </g>
+
+  <g stroke="#2A5885" stroke-width="1.6">
+    <path d="M 110 84 L 110 100" marker-end="url(#a1)"/>
+    <path d="M 110 144 L 110 160" marker-end="url(#a1)"/>
+    <path d="M 110 204 L 110 220" marker-end="url(#a1)"/>
+  </g>
+
+  <path d="M 200 44 C 236 44 236 264 200 264" stroke="#2A5885" stroke-width="1.6" stroke-dasharray="5 5"/>
+
+  <g>
+    <rect x="252" y="96" width="336" height="112" rx="14" fill="#132232" stroke="#3778B5" stroke-width="1.8"/>
+    <rect x="280" y="126" width="176" height="7" rx="3.5" fill="#6FA9D4"/>
+    <rect x="280" y="146" width="240" height="6" rx="3" fill="#33597D"/>
+    <rect x="280" y="162" width="204" height="6" rx="3" fill="#33597D"/>
+    <rect x="280" y="178" width="120" height="6" rx="3" fill="#2A4A68"/>
+  </g>
+
+  <g>
+    <circle cx="550" cy="152" r="34" fill="#0E2233" stroke="#4FA3D1" stroke-width="2.2"/>
+    <path d="M 536 152 L 546 163 L 565 141" stroke="#5FC9A0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <path d="M 236 152 L 246 152" stroke="#3778B5" stroke-width="1.8"/>
+  <path d="M 592 152 L 616 152" stroke="#3778B5" stroke-width="1.8" marker-end="url(#a2)"/>
+
+  <g opacity="0.9">
+    <rect x="252" y="228" width="72" height="22" rx="11" fill="#1B3346" stroke="#2A5885" stroke-width="1.4"/>
+    <circle cx="266" cy="239" r="4" fill="#5FC9A0"/>
+    <rect x="278" y="236" width="30" height="6" rx="3" fill="#4A7DA8"/>
+
+    <rect x="336" y="228" width="72" height="22" rx="11" fill="#1B3346" stroke="#2A5885" stroke-width="1.4"/>
+    <circle cx="350" cy="239" r="4" fill="#5FC9A0"/>
+    <rect x="362" y="236" width="30" height="6" rx="3" fill="#4A7DA8"/>
+
+    <rect x="420" y="228" width="72" height="22" rx="11" fill="#1B3346" stroke="#2A5885" stroke-width="1.4"/>
+    <circle cx="434" cy="239" r="4" fill="#E0A458"/>
+    <rect x="446" y="236" width="30" height="6" rx="3" fill="#4A7DA8"/>
+
+    <rect x="504" y="228" width="72" height="22" rx="11" fill="#1B3346" stroke="#2A5885" stroke-width="1.4"/>
+    <circle cx="518" cy="239" r="4" fill="#5FC9A0"/>
+    <rect x="530" y="236" width="30" height="6" rx="3" fill="#4A7DA8"/>
+  </g>
+
+  <defs>
+    <marker id="a1" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto">
+      <path d="M 0 0 L 8 4 L 0 8 Z" fill="#2A5885"/>
+    </marker>
+    <marker id="a2" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto">
+      <path d="M 0 0 L 8 4 L 0 8 Z" fill="#3778B5"/>
+    </marker>
+  </defs>
+</svg>

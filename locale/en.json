@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Claude preset",
+    "description": "An agent that works in passes instead of steps, pins a spec's hard rules as tests that fail first, and reports what it did and did not verify. Adds the 克劳德 agent to the preset roster of a new session.",
+    "detail": "docs/DETAIL.md"
+  }
+}

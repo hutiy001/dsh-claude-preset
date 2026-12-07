@@ -1,0 +1,22 @@
+{
+  "name": "dsh-claude-preset",
+  "version": "10.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Agent preset 克劳德: works in passes, pins a spec's hard rules as tests that fail first, reports only what it verified.",
+  "exports": {
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "reports",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" }
+  }
+}

@@ -1,0 +1,14 @@
+# dependencies
+node_modules/
+
+# OS / editor noise
+Thumbs.db
+.DS_Store
+desktop.ini
+*.swp
+*~
+
+# DSH runtime leftovers
+.credentials.yaml
+.env
+*.log
