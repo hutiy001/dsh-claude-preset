@@ -11,7 +11,7 @@
 把这个目录复制过去，**如果是 zip 先解压**——三种安装方式要的都是解压后的目录路径，不是压缩包。也可以直接克隆本仓库：
 
 ```powershell
-git clone https://github.com/<你的账号>/dsh-claude-preset.git
+git clone https://github.com/hutiy001/dsh-claude-preset.git
 ```
 
 然后在 DSH 里任选一种方式安装：
